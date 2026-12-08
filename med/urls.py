@@ -12,16 +12,16 @@ Class-based views
 Including another URLconf
     1. Add a URL to urlpatterns:  url(r'^blog/', include('blog.urls'))
 """
-from django.conf.urls import include, url
+from django.urls import include, path
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.conf import settings
 
 urlpatterns = [
-    url(r'^dna/', include('dna.urls')),
-    url(r'^glukokortikoidy/', include('glukokortikoidy.urls')),
-    url(r'^prognoza/', include('prognoza.urls')),
-    url(r'^alergie/', include('alergie.urls')),
+    path('dna/', include('dna.urls')),
+    path('glukokortikoidy/', include('glukokortikoidy.urls')),
+    path('prognoza/', include('prognoza.urls')),
+    path('alergie/', include('alergie.urls')),
 ]
 
 if settings.DEBUG:

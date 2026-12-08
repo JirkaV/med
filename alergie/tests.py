@@ -1,4 +1,4 @@
-from matcher import find_matches
+from .matcher import find_matches
 
 def test_matcher():
     assert find_matches('') == []
